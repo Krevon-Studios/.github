@@ -1,52 +1,40 @@
 <p align="center">
-  <img src="assets/logo_compact.png" alt="Krevon Studios" width="480" />
-</p>
-
-<h1 align="center">We Make Breathtaking Games</h1>
-
-<p align="center">
-  Independent game studio crafting experiences that linger long after you look away.
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo-light.png">
+    <img src="assets/logo-dark.png" width="360" alt="Krevon Studios">
+  </picture>
 </p>
 
 <p align="center">
-  <a href="https://store.steampowered.com/developer/krevonstudios">Steam</a> &nbsp;·&nbsp;
+  An independent game studio from Lahore, Pakistan. We make games that stay with you after you stop playing.
+</p>
+
+<p align="center">
+  <a href="https://store.steampowered.com/publisher/krevonstudios">Steam</a> &nbsp;·&nbsp;
+  <a href="https://discord.gg/EG25fh8RN9">Discord</a> &nbsp;·&nbsp;
   <a href="https://www.youtube.com/@KrevonStudios">YouTube</a> &nbsp;·&nbsp;
-  <a href="https://discord.gg/krevonstudios">Discord</a>
+  <a href="https://x.com/KrevonStudios">X</a> &nbsp;·&nbsp;
+  <a href="https://instagram.com/krevonstudiosofficial">Instagram</a> &nbsp;·&nbsp;
+  <a href="https://tiktok.com/@krevon.studios">TikTok</a> &nbsp;·&nbsp;
+  <a href="https://linkedin.com/company/krevon-studios">LinkedIn</a>
 </p>
 
----
+### Abyss Occult
 
-## 🎮 Featured Title — Abyss Occult
+<a href="https://store.steampowered.com/app/3333410/Abyss_Occult/"><img src="assets/abyss-occult-cover.jpg" width="100%" alt="Abyss Occult cover art: a hand holding a flip phone light under a pale, red-eyed figure hanging upside down"></a>
 
-> *Descend into the unknown.*
+Our first game is a first-person psychological horror game. You wake up somewhere you shouldn't be, with a flip phone as your only light. Its battery decides everything: every puzzle, every hallway and every chase.
 
-Our debut title plunges you into a darkness that lingers long after you look away. No combat. No hand-holding. Just you, a phone, and something watching from the deep.
+The free demo is on Steam, and it was part of Steam Next Fest 2026.
 
-The demo is live — experience the terror for yourself.
+**[Wishlist on Steam](https://store.steampowered.com/app/3333410/Abyss_Occult/)** &nbsp;·&nbsp; **[Play the free demo](https://store.steampowered.com/app/4327030/Abyss_Occult_Demo/)** &nbsp;·&nbsp; **[Watch the trailer](https://www.youtube.com/watch?v=gFgHP8A9ON8)**
 
-<p>
-  <a href="https://store.steampowered.com/app/yourappid/Abyss_Occult/"><strong>Wishlist on Steam →</strong></a>
-  &nbsp;&nbsp;
-  <a href="https://store.steampowered.com/app/yourappid/Abyss_Occult/"><strong>Play the Demo →</strong></a>
-</p>
+<img src="assets/abyss-occult-1.jpg" width="32.5%" alt="Abyss Occult: pressure gauges and yellow valves lit by the player's flip phone">
+<img src="assets/abyss-occult-2.jpg" width="32.5%" alt="Abyss Occult: an old television on a red cabinet showing a single staring eye">
+<img src="assets/abyss-occult-6.jpg" width="32.5%" alt="Abyss Occult: a white corridor with RUN scrawled in red across every wall">
 
----
+### Who we are
 
-## 🔗 Connect With Us
+Krevon Studios was founded by [Muhammad Ahmad](https://github.com/AhmadKrevon), who leads programming on our games. A small team helps with the rest.
 
-| Platform | Link |
-|----------|------|
-| 📧 Email | krevonstudios@gmail.com |
-| 🎮 Steam | [Publisher Page](https://store.steampowered.com/developer/krevonstudios) |
-| 💬 Discord | [Join the community](https://discord.gg/krevonstudios) |
-| 🐦 Twitter / X | [@KrevonStudios](https://x.com/KrevonStudios) |
-| ▶️ YouTube | [@KrevonStudios](https://youtube.com/@KrevonStudios) |
-| 📸 Instagram | [@KrevonStudios](https://instagram.com/KrevonStudios) |
-| 🎵 TikTok | [@KrevonStudios](https://tiktok.com/@KrevonStudios) |
-| 🦋 Bluesky | [@krevonstudios.bsky.social](https://bsky.app/profile/krevonstudios.bsky.social) |
-
----
-
-<p align="center">
-  © 2026 Krevon Studios. All rights reserved.
-</p>
+For business, write to krevonstudios@gmail.com or join our [Discord](https://discord.gg/EG25fh8RN9).
